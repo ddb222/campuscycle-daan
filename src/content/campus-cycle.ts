@@ -102,15 +102,15 @@ export const CAMPUS_CYCLE = {
   // copy that goes stale when an editor changes the price. An editor can add a description in /admin.
   repairs: [
     {
-      name: 'Check (5min)',
+      name: 'Check',
       price: 10,
     },
     {
-      name: 'Each small repair (15min)',
+      name: 'Each small repair',
       price: 5,
     },
     {
-      name: 'Full service (1h)',
+      name: 'Full service',
       price: 45,
     },
   ],
@@ -136,7 +136,7 @@ export const CAMPUS_CYCLE = {
 export const MADE_UP_DATA_NOTICE = 'This is a practice project: use made-up details; no one will contact you.'
 
 // What the booking confirmation page shows after a booking was saved.
-export const BOOKING_CONFIRMATION = `Your booking is saved. ${MADE_UP_DATA_NOTICE}`
+export const BOOKING_CONFIRMATION = `Your booking is saved, please check your email for further information. ${MADE_UP_DATA_NOTICE}`
 
 // The kinds of value above, for code that wants to name them, for example `(w: CampusCycleWorkshop)`.
 export type CampusCycleWorkshop = (typeof CAMPUS_CYCLE.workshops)[number]
