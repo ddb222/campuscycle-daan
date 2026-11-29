@@ -102,15 +102,15 @@ export const CAMPUS_CYCLE = {
   // copy that goes stale when an editor changes the price. An editor can add a description in /admin.
   repairs: [
     {
-      name: 'Check',
+      name: 'Check (5min)',
       price: 10,
     },
     {
-      name: 'Each small repair',
+      name: 'Each small repair (15min)',
       price: 5,
     },
     {
-      name: 'Full service',
+      name: 'Full service (1h)',
       price: 45,
     },
   ],
